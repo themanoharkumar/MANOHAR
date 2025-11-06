@@ -1,0 +1,5 @@
+tuple = ("men", "women", "marvel", "dc", 1,3,5,11,"batman")
+print(tuple)
+print(tuple[:3])
+print(tuple[3:1])
+print(tuple[4:])
